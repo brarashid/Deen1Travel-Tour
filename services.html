@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deen Travel & Tour — Guiding Your Journey in Faith and Beyond</title>
+<meta name="description" content="Deen Travel & Tour — Your trusted partner for Umrah packages, visa assistance, work abroad programs, flight booking, and hotel reservations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="DeenTravelAndTour.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="home.html">
+      <div class="logo-icon"><img src="Deen logo.jpeg" alt="Deen 1 Travel And Tour"></div>
+      <div class="logo-text">
+        <div class="logo-name">DEEN 1 TRAVEL AND TOUR</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="home.html" data-page="home"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="services.html" class="active" data-page="services">Services</a></li>
+      <li><a href="umrah.html" data-page="umrah">Umrah</a></li>
+      <li><a href="work-abroad.html" data-page="work-abroad">Work Abroad</a></li>
+      <li><a href="contact.html" data-page="contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+233592007333" class="btn-secondary" style="padding:10px 18px; font-size:0.82rem; display:flex; gap:6px; align-items:center;"><i class="fas fa-phone"></i> Contact Us</a>
+      <button class="btn-primary" onclick="showPage('contact')"><i class="fas fa-calendar"></i> Book Now</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="home.html" onclick="toggleMenu()"><i class="fas fa-home"></i> Home</a>
+  <a href="about.html" onclick="toggleMenu()"><i class="fas fa-info-circle"></i> About Us</a>
+  <a href="services.html" onclick="toggleMenu()"><i class="fas fa-th-large"></i> Services</a>
+  <a href="umrah.html" onclick="toggleMenu()"><i class="fas fa-kaaba"></i> Umrah Packages</a>
+  <a href="work-abroad.html" onclick="toggleMenu()"><i class="fas fa-globe"></i> Work Abroad</a>
+  <a href="contact.html" onclick="toggleMenu()"><i class="fas fa-phone"></i> Contact</a>
+  <button class="btn-primary" onclick="showPage('contact');toggleMenu()"><i class="fas fa-calendar"></i> Book Consultation</button>
+</div>
+
+<div id="page-services" class="page active">
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Home <i class="fas fa-chevron-right" style="font-size:0.7rem;"></i> <span>Services</span></div>
+      <h1>Our Premium Services</h1>
+      <p>Comprehensive travel solutions designed to make every journey smooth, safe, and spiritually rewarding.</p>
+    </div>
+  </div>
+  <section class="services-full">
+    <div class="container">
+      <div class="service-full-card">
+        <div class="sf-visual purple"><i class="fas fa-kaaba"></i></div>
+        <div class="sf-info">
+          <div class="section-tag"><i class="fas fa-kaaba"></i> Core Service</div>
+          <h3>Umrah Travel Services</h3>
+          <p>We offer comprehensive Umrah packages that cover every aspect of your sacred journey — from the moment you contact us to the moment you return home safely. Our dedicated Umrah team ensures a spiritually enriching and logistically seamless pilgrimage.</p>
+          <ul class="sf-features">
+            <li><i class="fas fa-check"></i> Umrah visa processing & submission</li>
+            <li><i class="fas fa-check"></i> Return flight bookings on major airlines</li>
+            <li><i class="fas fa-check"></i> 3-star to 5-star hotel options in Makkah & Madinah</li>
+            <li><i class="fas fa-check"></i> Private or group airport transfers</li>
+            <li><i class="fas fa-check"></i> Experienced Umrah guides</li>
+            <li><i class="fas fa-check"></i> 24/7 on-ground support during your trip</li>
+          </ul>
+          <button class="btn-primary" onclick="showPage('umrah')"><i class="fas fa-kaaba"></i> View Umrah Packages</button>
+        </div>
+      </div>
+      <div class="service-full-card service-full-card--hajj">
+        <div class="sf-visual gold"><i class="fas fa-mosque"></i></div>
+        <div class="sf-info">
+          <div class="section-tag"><i class="fas fa-star-and-crescent"></i> Hajj Services</div>
+          <h3>Complete Hajj Travel Coordination</h3>
+          <p>Our Hajj service is designed for pilgrims who want clear guidance, careful planning, and dependable support from registration through return. We assist with documentation, travel arrangements, accommodation planning, transport coordination, and preparation for the sacred days of Hajj.</p>
+          <ul class="sf-features">
+            <li><i class="fas fa-check"></i> Hajj registration and documentation guidance</li>
+            <li><i class="fas fa-check"></i> Saudi visa and travel requirement support</li>
+            <li><i class="fas fa-check"></i> Flight, hotel, and ground transport coordination</li>
+            <li><i class="fas fa-check"></i> Makkah, Madinah, Mina, Arafat, and Muzdalifah planning</li>
+            <li><i class="fas fa-check"></i> Pre-departure orientation for rites and travel readiness</li>
+            <li><i class="fas fa-check"></i> Group support and communication throughout the journey</li>
+          </ul>
+          <button class="btn-primary" onclick="showPage('contact')"><i class="fas fa-calendar-check"></i> Enquire About Hajj</button>
+        </div>
+      </div>
+      <div class="service-full-card">
+        <div class="sf-visual orange"><i class="fas fa-passport"></i></div>
+        <div class="sf-info">
+          <div class="section-tag"><i class="fas fa-file-alt"></i> Visa Services</div>
+          <h3>Visa Assistance</h3>
+          <p>Our experienced visa consultants provide end-to-end support for a wide range of visa applications. We navigate complex immigration requirements so you don't have to — maximizing your chances of a successful, timely approval.</p>
+          <ul class="sf-features">
+            <li><i class="fas fa-check"></i> Saudi Arabia (Umrah, Visit, Business)</li>
+            <li><i class="fas fa-check"></i> UAE, Qatar, Kuwait, Oman visas</li>
+            <li><i class="fas fa-check"></i> UK, Canada, Schengen visas</li>
+            <li><i class="fas fa-check"></i> Document preparation and review</li>
+            <li><i class="fas fa-check"></i> Application tracking and follow-up</li>
+            <li><i class="fas fa-check"></i> Embassy interview coaching</li>
+          </ul>
+          <button class="btn-primary" onclick="showPage('contact')"><i class="fas fa-calendar"></i> Book Consultation</button>
+        </div>
+      </div>
+      <div class="service-full-card">
+        <div class="sf-visual blue"><i class="fas fa-plane"></i></div>
+        <div class="sf-info">
+          <div class="section-tag"><i class="fas fa-plane"></i> Flights</div>
+          <h3>Flight Reservations</h3>
+          <p>We search and secure the best available flight options for individuals, families, and corporate groups. Whether you need economy class or business class seats, we find competitive rates on all major airlines serving Ghana.</p>
+          <ul class="sf-features">
+            <li><i class="fas fa-check"></i> All major airlines from Kotoka International</li>
+            <li><i class="fas fa-check"></i> Group booking discounts (10+ passengers)</li>
+            <li><i class="fas fa-check"></i> Flexible date and route options</li>
+            <li><i class="fas fa-check"></i> Economy, Business & First Class</li>
+            <li><i class="fas fa-check"></i> Ticket reissuance and changes</li>
+          </ul>
+          <button class="btn-primary" onclick="showPage('contact')"><i class="fas fa-ticket-alt"></i> Book a Flight</button>
+        </div>
+      </div>
+      <div class="service-full-card">
+        <div class="sf-visual green"><i class="fas fa-hotel"></i></div>
+        <div class="sf-info">
+          <div class="section-tag"><i class="fas fa-hotel"></i> Accommodations</div>
+          <h3>Hotel Reservations</h3>
+          <p>We partner with carefully selected hotels near the Haramain as well as international properties to ensure comfortable, clean, and convenient accommodations for every traveler — from budget-conscious pilgrims to luxury seekers.</p>
+          <ul class="sf-features">
+            <li><i class="fas fa-check"></i> Hotels steps from Masjid Al-Haram</li>
+            <li><i class="fas fa-check"></i> Madinah properties near Masjid An-Nabawi</li>
+            <li><i class="fas fa-check"></i> International city hotels (UAE, UK, etc.)</li>
+            <li><i class="fas fa-check"></i> 2-star to 5-star options available</li>
+            <li><i class="fas fa-check"></i> Halal-certified properties preferred</li>
+          </ul>
+          <button class="btn-primary" onclick="showPage('contact')"><i class="fas fa-bed"></i> Book Hotels</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div><!-- FOOTER -->
+<footer>
+  <div class="footer-accent"></div>
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand-wrap">
+        <div class="logo" style="text-decoration:none; justify-content:center;">
+          <div class="logo-icon"><img src="Deen logo.jpeg" alt="Deen 1 Travel And Tour"></div>
+          <div class="logo-text">
+            <div class="logo-name" style="color:white;">DEEN 1 TRAVEL AND TOUR</div>
+          </div>
+        </div>
+        <p class="footer-tagline">Guiding Your Journey in Faith and Beyond</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="home.html">Home</a>
+        <span class="footer-sep">·</span>
+        <a href="about.html">About</a>
+        <span class="footer-sep">·</span>
+        <a href="services.html">Services</a>
+        <span class="footer-sep">·</span>
+        <a href="umrah.html">Umrah</a>
+        <span class="footer-sep">·</span>
+        <a href="work-abroad.html">Work Abroad</a>
+        <span class="footer-sep">·</span>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-contact-row">
+        <span><i class="fas fa-map-marker-alt"></i> Accra, Ghana</span>
+        <span class="footer-sep">·</span>
+        <span><i class="fas fa-phone"></i> +233 592 007 333 / +233 595 622 500</span>
+        <span class="footer-sep">·</span>
+        <span><i class="fas fa-envelope"></i> info@deen1travel.com</span>
+      </div>
+      <div class="footer-social">
+        <a class="social-btn fb"><i class="fab fa-facebook-f"></i></a>
+        <a class="social-btn tt"><i class="fab fa-tiktok"></i></a>
+        <a class="social-btn xtwitter"><i class="fab fa-x-twitter"></i></a>
+        <a class="social-btn wa"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Deen 1 Travel & Tour. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <div class="whatsapp-tooltip">Chat on WhatsApp</div>
+  <a class="whatsapp-btn" href="#" onclick="return false;"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<script src="DeenTravelAndTour.js"></script>
+</body>
+</html>

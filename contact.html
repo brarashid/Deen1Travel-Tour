@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deen Travel & Tour — Guiding Your Journey in Faith and Beyond</title>
+<meta name="description" content="Deen Travel & Tour — Your trusted partner for Umrah packages, visa assistance, work abroad programs, flight booking, and hotel reservations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="DeenTravelAndTour.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="home.html">
+      <div class="logo-icon"><img src="Deen logo.jpeg" alt="Deen 1 Travel And Tour"></div>
+      <div class="logo-text">
+        <div class="logo-name">DEEN 1 TRAVEL AND TOUR</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="home.html" data-page="home"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="services.html" data-page="services">Services</a></li>
+      <li><a href="umrah.html" data-page="umrah">Umrah</a></li>
+      <li><a href="work-abroad.html" data-page="work-abroad">Work Abroad</a></li>
+      <li><a href="contact.html" class="active" data-page="contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+233592007333" class="btn-secondary" style="padding:10px 18px; font-size:0.82rem; display:flex; gap:6px; align-items:center;"><i class="fas fa-phone"></i> Contact Us</a>
+      <button class="btn-primary" onclick="showPage('contact')"><i class="fas fa-calendar"></i> Book Now</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="home.html" onclick="toggleMenu()"><i class="fas fa-home"></i> Home</a>
+  <a href="about.html" onclick="toggleMenu()"><i class="fas fa-info-circle"></i> About Us</a>
+  <a href="services.html" onclick="toggleMenu()"><i class="fas fa-th-large"></i> Services</a>
+  <a href="umrah.html" onclick="toggleMenu()"><i class="fas fa-kaaba"></i> Umrah Packages</a>
+  <a href="work-abroad.html" onclick="toggleMenu()"><i class="fas fa-globe"></i> Work Abroad</a>
+  <a href="contact.html" onclick="toggleMenu()"><i class="fas fa-phone"></i> Contact</a>
+  <button class="btn-primary" onclick="showPage('contact');toggleMenu()"><i class="fas fa-calendar"></i> Book Consultation</button>
+</div>
+
+<div id="page-contact" class="page active">
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Home <i class="fas fa-chevron-right" style="font-size:0.7rem;"></i> <span>Contact</span></div>
+      <h1>Get In Touch</h1>
+      <p>Our travel consultants are ready to answer your questions and help you plan the journey of a lifetime.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="contact-layout">
+      <div class="contact-info-side">
+        <div class="contact-info-card">
+          <h3>Contact Information</h3>
+          <p>Reach us through any of the following channels. We respond promptly and are available 6 days a week.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="cd-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="cd-info"><strong>Office Address</strong><span>Accra, Ghana — Near Kotoka International Airport</span></div>
+            </div>
+            <div class="contact-detail">
+              <div class="cd-icon"><i class="fas fa-phone"></i></div>
+              <div class="cd-info"><strong>Phone Number</strong><span>+233 592 007 333</span><span>+233 595 622 500</span></div>
+            </div>
+            <div class="contact-detail">
+              <div class="cd-icon"><i class="fab fa-whatsapp"></i></div>
+              <div class="cd-info"><strong>WhatsApp</strong><span>+233 592 007 333</span><span>+233 595 622 500</span></div>
+            </div>
+            <div class="contact-detail">
+              <div class="cd-icon"><i class="fas fa-envelope"></i></div>
+              <div class="cd-info"><strong>Email</strong><span>info@deen1travel.com</span></div>
+            </div>
+          </div>
+          <div class="hours-box">
+            <h4><i class="fas fa-clock"></i> Business Hours</h4>
+            <div class="hours-row"><span>Monday – Friday</span><span>8:00 AM – 6:00 PM</span></div>
+            <div class="hours-row"><span>Saturday</span><span>9:00 AM – 4:00 PM</span></div>
+            <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-side">
+        <div class="contact-form">
+          <h3><i class="fas fa-paper-plane" style="color:var(--purple); margin-right:8px;"></i>Send Us a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label>Email Address *</label>
+              <input type="email" placeholder="your@email.com">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+233 592 007 333">
+            </div>
+            <div class="form-group">
+              <label>Service Interested In *</label>
+              <select>
+                <option value="">Select a service...</option>
+                <option>Umrah Package</option>
+                <option>Hajj Services</option>
+                <option>Visa Assistance</option>
+                <option>Work Abroad Program</option>
+                <option>Flight Booking</option>
+                <option>Hotel Reservation</option>
+                <option>Travel Consultation</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell us about your travel plans, questions, or how we can help you..."></textarea>
+          </div>
+          <button class="btn-primary" style="width:100%; justify-content:center;" onclick="handleFormSubmit(this)"><i class="fas fa-paper-plane"></i> Send Message</button>
+          <a class="wa-cta" href="#" onclick="return false;">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+              <span>Or chat with us on WhatsApp</span>
+              <div style="font-size:0.78rem; color:#007030; margin-top:2px;">Usually responds within minutes</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Map Placeholder -->
+  <div style="background:var(--bg-light); padding:20px 0 0;">
+    <div class="container">
+      <div style="background:linear-gradient(135deg,#EEE0FF,#F0F8FF); border-radius:20px; height:260px; display:flex; align-items:center; justify-content:center; border:1px solid var(--border); margin-bottom:0;">
+        <div style="text-align:center;">
+          <div style="font-size:3rem; margin-bottom:12px; color:var(--purple);"><i class="fas fa-map-marker-alt"></i></div>
+          <strong style="display:block; font-size:1rem; margin-bottom:4px;">Find Us in Accra, Ghana</strong>
+          <span style="font-size:0.85rem; color:var(--text-mid);">Near Kotoka International Airport • Interactive map available on request</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- FOOTER -->
+<footer>
+  <div class="footer-accent"></div>
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand-wrap">
+        <div class="logo" style="text-decoration:none; justify-content:center;">
+          <div class="logo-icon"><img src="Deen logo.jpeg" alt="Deen 1 Travel And Tour"></div>
+          <div class="logo-text">
+            <div class="logo-name" style="color:white;">DEEN 1 TRAVEL AND TOUR</div>
+          </div>
+        </div>
+        <p class="footer-tagline">Guiding Your Journey in Faith and Beyond</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="home.html">Home</a>
+        <span class="footer-sep">·</span>
+        <a href="about.html">About</a>
+        <span class="footer-sep">·</span>
+        <a href="services.html">Services</a>
+        <span class="footer-sep">·</span>
+        <a href="umrah.html">Umrah</a>
+        <span class="footer-sep">·</span>
+        <a href="work-abroad.html">Work Abroad</a>
+        <span class="footer-sep">·</span>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-contact-row">
+        <span><i class="fas fa-map-marker-alt"></i> Accra, Ghana</span>
+        <span class="footer-sep">·</span>
+        <span><i class="fas fa-phone"></i> +233 592 007 333 / +233 595 622 500</span>
+        <span class="footer-sep">·</span>
+        <span><i class="fas fa-envelope"></i> info@deen1travel.com</span>
+      </div>
+      <div class="footer-social">
+        <a class="social-btn fb"><i class="fab fa-facebook-f"></i></a>
+        <a class="social-btn tt"><i class="fab fa-tiktok"></i></a>
+        <a class="social-btn xtwitter"><i class="fab fa-x-twitter"></i></a>
+        <a class="social-btn wa"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Deen 1 Travel & Tour. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <div class="whatsapp-tooltip">Chat on WhatsApp</div>
+  <a class="whatsapp-btn" href="#" onclick="return false;"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<script src="DeenTravelAndTour.js"></script>
+</body>
+</html>

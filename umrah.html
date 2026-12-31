@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deen Travel & Tour — Guiding Your Journey in Faith and Beyond</title>
+<meta name="description" content="Deen Travel & Tour — Your trusted partner for Umrah packages, visa assistance, work abroad programs, flight booking, and hotel reservations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="DeenTravelAndTour.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="home.html">
+      <div class="logo-icon"><img src="Deen logo.jpeg" alt="Deen 1 Travel And Tour"></div>
+      <div class="logo-text">
+        <div class="logo-name">DEEN 1 TRAVEL AND TOUR</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="home.html" data-page="home"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="services.html" data-page="services">Services</a></li>
+      <li><a href="umrah.html" class="active" data-page="umrah">Umrah</a></li>
+      <li><a href="work-abroad.html" data-page="work-abroad">Work Abroad</a></li>
+      <li><a href="contact.html" data-page="contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+233592007333" class="btn-secondary" style="padding:10px 18px; font-size:0.82rem; display:flex; gap:6px; align-items:center;"><i class="fas fa-phone"></i> Contact Us</a>
+      <button class="btn-primary" onclick="showPage('contact')"><i class="fas fa-calendar"></i> Book Now</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="home.html" onclick="toggleMenu()"><i class="fas fa-home"></i> Home</a>
+  <a href="about.html" onclick="toggleMenu()"><i class="fas fa-info-circle"></i> About Us</a>
+  <a href="services.html" onclick="toggleMenu()"><i class="fas fa-th-large"></i> Services</a>
+  <a href="umrah.html" onclick="toggleMenu()"><i class="fas fa-kaaba"></i> Umrah Packages</a>
+  <a href="work-abroad.html" onclick="toggleMenu()"><i class="fas fa-globe"></i> Work Abroad</a>
+  <a href="contact.html" onclick="toggleMenu()"><i class="fas fa-phone"></i> Contact</a>
+  <button class="btn-primary" onclick="showPage('contact');toggleMenu()"><i class="fas fa-calendar"></i> Book Consultation</button>
+</div>
+
+<div id="page-umrah" class="page active">
+  <div class="umrah-hero">
+    <div class="kaaba-bg"><i class="fas fa-kaaba"></i></div>
+    <div class="container" style="position:relative; z-index:2;">
+      <div class="section-tag" style="background:rgba(255,255,255,0.1); border-color:rgba(255,255,255,0.2); color:rgba(255,255,255,0.9); margin-bottom:20px;"><i class="fas fa-kaaba"></i> Sacred Pilgrimage</div>
+      <h1>Perform Umrah With <span class="accent">Complete Peace of Mind</span></h1>
+      <p>Trust Deen Travel & Tour to arrange every detail of your sacred journey — from visa to accommodation to spiritual guidance on the ground.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap; margin-top:12px;">
+        <button class="btn-orange" onclick="showPage('contact')"><i class="fas fa-calendar-check"></i> Book Umrah Package</button>
+        <button class="btn-secondary" style="border-color:rgba(255,255,255,0.4); color:white;"><i class="fas fa-phone"></i> Call for Details</button>
+      </div>
+    </div>
+  </div>
+
+  <section style="padding:80px 0; background:white;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fas fa-star"></i> Why Choose Us</div>
+        <h2 class="section-title">Perform Umrah <span>With Deen Travel</span></h2>
+        <p class="section-subtitle" style="margin:0 auto;">We have guided hundreds of pilgrims through the most spiritually significant journey of their lives. Here's why they trust us.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:48px;" class="three-col-grid">
+        <div style="background:var(--bg-light); border-radius:20px; padding:28px; text-align:center; border:1px solid var(--border);">
+          <div class="umrah-feature-icon"><i class="fas fa-file-alt"></i></div>
+          <h4 style="font-size:1rem; font-weight:700; margin-bottom:8px;">Complete Visa Support</h4>
+          <p style="font-size:0.85rem; color:var(--text-mid); line-height:1.6;">We handle all Umrah visa documentation, submissions, and follow-ups with the Saudi consulate.</p>
+        </div>
+        <div style="background:var(--bg-light); border-radius:20px; padding:28px; text-align:center; border:1px solid var(--border);">
+          <div class="umrah-feature-icon"><i class="fas fa-hotel"></i></div>
+          <h4 style="font-size:1rem; font-weight:700; margin-bottom:8px;">Premium Accommodation</h4>
+          <p style="font-size:0.85rem; color:var(--text-mid); line-height:1.6;">Carefully selected hotels with proximity to Masjid Al-Haram and Masjid An-Nabawi for your convenience.</p>
+        </div>
+        <div style="background:var(--bg-light); border-radius:20px; padding:28px; text-align:center; border:1px solid var(--border);">
+          <div class="umrah-feature-icon"><i class="fas fa-hands-praying"></i></div>
+          <h4 style="font-size:1rem; font-weight:700; margin-bottom:8px;">Spiritual Guidance</h4>
+          <p style="font-size:0.85rem; color:var(--text-mid); line-height:1.6;">Experienced Umrah guides accompany you to explain rituals, duas, and the spiritual significance of each act.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comparison-table" style="background:var(--bg-light); padding:80px 0;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fas fa-table"></i> Package Comparison</div>
+        <h2 class="section-title">Compare Our <span>Umrah Packages</span></h2>
+      </div>
+      <div style="overflow-x:auto; margin-top:36px;">
+        <table class="compare-table" style="background:white; border-radius:20px; overflow:hidden; box-shadow:0 4px 24px rgba(0,0,0,0.06);">
+          <thead>
+            <tr>
+              <th style="text-align:left; padding:20px;">Features</th>
+              <th>Economy</th>
+              <th class="featured-col">Standard <i class="fas fa-star" style="color:#FFB800;"></i></th>
+              <th>Premium</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Duration</td><td>10 Days</td><td class="featured-col"><strong>14 Days</strong></td><td>21 Days</td></tr>
+            <tr><td>Hotel Rating</td><td>3 Stars</td><td class="featured-col"><strong>4 Stars</strong></td><td>5 Stars</td></tr>
+            <tr><td>Hotel Proximity to Haram</td><td>800m+</td><td class="featured-col"><strong>400m</strong></td><td>100m</td></tr>
+            <tr><td>Flights</td><td>Economy</td><td class="featured-col"><strong>Economy Premium</strong></td><td>Business Class</td></tr>
+            <tr><td>Transport</td><td>Group Bus</td><td class="featured-col"><strong>Private Van</strong></td><td>VIP Car</td></tr>
+            <tr><td>Umrah Visa</td><td><i class="fas fa-check-circle check-icon"></i></td><td class="featured-col"><i class="fas fa-check-circle check-icon"></i></td><td><i class="fas fa-check-circle check-icon"></i></td></tr>
+            <tr><td>Madinah Visit</td><td><i class="fas fa-times-circle cross-icon"></i></td><td class="featured-col"><i class="fas fa-check-circle check-icon"></i></td><td><i class="fas fa-check-circle check-icon"></i></td></tr>
+            <tr><td>Dedicated Guide</td><td><i class="fas fa-times-circle cross-icon"></i></td><td class="featured-col"><i class="fas fa-check-circle check-icon"></i></td><td><i class="fas fa-check-circle check-icon"></i></td></tr>
+            <tr><td>Meals Included</td><td><i class="fas fa-times-circle cross-icon"></i></td><td class="featured-col"><i class="fas fa-times-circle cross-icon"></i></td><td><i class="fas fa-check-circle check-icon"></i></td></tr>
+            <tr><td>Taif Ziyarat</td><td><i class="fas fa-times-circle cross-icon"></i></td><td class="featured-col"><i class="fas fa-times-circle cross-icon"></i></td><td><i class="fas fa-check-circle check-icon"></i></td></tr>
+            <tr style="border-bottom:none;">
+              <td><strong>Pricing</strong></td>
+              <td><button class="btn-secondary" style="padding:8px 16px; font-size:0.8rem;" onclick="showPage('contact')">Get Quote</button></td>
+              <td class="featured-col"><button class="btn-orange" style="padding:8px 16px; font-size:0.8rem;" onclick="showPage('contact')">Get Quote</button></td>
+              <td><button class="btn-primary" style="padding:8px 16px; font-size:0.8rem;" onclick="showPage('contact')">Get Quote</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="holy-sites">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fas fa-kaaba"></i> Sacred Destinations</div>
+        <h2 class="section-title">Explore the <span>Holy Lands</span></h2>
+        <p class="section-subtitle" style="margin:0 auto;">From the blessed house of Allah to the resting place of the Prophet, your Umrah journey passes through the most sacred places on Earth.</p>
+      </div>
+      <div class="holy-sites-grid">
+        <div class="holy-card holy-card--featured">
+          <div class="holy-card-icon"><i class="fas fa-kaaba"></i></div>
+          <div class="holy-card-body">
+            <h3>Masjid Al-Haram</h3>
+            <p>The Grand Mosque in Makkah — home of the Holy Kaaba, the direction of prayer for over 1.8 billion Muslims worldwide. Perform Tawaf and stand before the House of Allah.</p>
+            <div class="holy-card-badge"><i class="fas fa-map-marker-alt"></i> Makkah Al-Mukarramah</div>
+          </div>
+        </div>
+        <div class="holy-card">
+          <div class="holy-card-icon holy-card-icon--blue"><i class="fas fa-mosque"></i></div>
+          <h4>Masjid An-Nabawi</h4>
+          <p>The Prophet's Mosque in Madinah, built by the Prophet Muhammad (SAW). Pray within its sacred walls and send salutations at the Rawdah.</p>
+          <div class="holy-card-badge"><i class="fas fa-map-marker-alt"></i> Madinah Al-Munawwarah</div>
+        </div>
+        <div class="holy-card">
+          <div class="holy-card-icon holy-card-icon--gold"><i class="fas fa-water"></i></div>
+          <h4>Zamzam Well</h4>
+          <p>The miraculous well that has flowed without interruption for over 4,000 years. Drink from its blessed water as an act of Sunnah and spiritual renewal.</p>
+          <div class="holy-card-badge"><i class="fas fa-map-marker-alt"></i> Inside Masjid Al-Haram</div>
+        </div>
+        <div class="holy-card">
+          <div class="holy-card-icon holy-card-icon--green"><i class="fas fa-mountain"></i></div>
+          <h4>Mount Arafat</h4>
+          <p>The plain of Arafat — the most essential stop of Hajj and a deeply spiritual site for Umrah pilgrims. A place of supplication and divine mercy.</p>
+          <div class="holy-card-badge"><i class="fas fa-map-marker-alt"></i> 20km from Makkah</div>
+        </div>
+        <div class="holy-card">
+          <div class="holy-card-icon holy-card-icon--teal"><i class="fas fa-route"></i></div>
+          <h4>Sa'i — Al-Safa & Al-Marwa</h4>
+          <p>Walk seven times between the hills of Safa and Marwa in remembrance of Hajar (AS) and her search for water — a rite of deep spiritual meaning.</p>
+          <div class="holy-card-badge"><i class="fas fa-map-marker-alt"></i> Masjid Al-Haram</div>
+        </div>
+        <div class="holy-card">
+          <div class="holy-card-icon holy-card-icon--orange"><i class="fas fa-hands-praying"></i></div>
+          <h4>Mina — The Tent City</h4>
+          <p>The valley of Mina hosts millions of pilgrims during Hajj season. A symbol of unity, humility, and brotherhood among Muslims from every corner of the globe.</p>
+          <div class="holy-card-badge"><i class="fas fa-map-marker-alt"></i> Valley of Mina, Makkah</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking-steps">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fas fa-route"></i> Booking Process</div>
+        <h2 class="section-title">How to Book Your <span>Umrah</span></h2>
+      </div>
+      <div class="steps-track">
+        <div class="step-item">
+          <div class="step-circle">1</div>
+          <h4>Consultation</h4>
+          <p>Contact us for a free consultation session</p>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">2</div>
+          <h4>Registration</h4>
+          <p>Complete registration & submit documents</p>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">3</div>
+          <h4>Visa Processing</h4>
+          <p>We handle your Umrah visa application</p>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">4</div>
+          <h4>Preparation</h4>
+          <p>Pre-departure briefing & travel prep</p>
+        </div>
+        <div class="step-item">
+          <div class="step-circle" style="background:linear-gradient(135deg,var(--orange),var(--orange-light)); box-shadow:0 4px 20px rgba(255,122,0,0.3);">5</div>
+          <h4>Departure</h4>
+          <p>Travel to the holy lands with confidence</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div><!-- FOOTER -->
+<footer>
+  <div class="footer-accent"></div>
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand-wrap">
+        <div class="logo" style="text-decoration:none; justify-content:center;">
+          <div class="logo-icon"><img src="Deen logo.jpeg" alt="Deen 1 Travel And Tour"></div>
+          <div class="logo-text">
+            <div class="logo-name" style="color:white;">DEEN 1 TRAVEL AND TOUR</div>
+          </div>
+        </div>
+        <p class="footer-tagline">Guiding Your Journey in Faith and Beyond</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="home.html">Home</a>
+        <span class="footer-sep">·</span>
+        <a href="about.html">About</a>
+        <span class="footer-sep">·</span>
+        <a href="services.html">Services</a>
+        <span class="footer-sep">·</span>
+        <a href="umrah.html">Umrah</a>
+        <span class="footer-sep">·</span>
+        <a href="work-abroad.html">Work Abroad</a>
+        <span class="footer-sep">·</span>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-contact-row">
+        <span><i class="fas fa-map-marker-alt"></i> Accra, Ghana</span>
+        <span class="footer-sep">·</span>
+        <span><i class="fas fa-phone"></i> +233 592 007 333 / +233 595 622 500</span>
+        <span class="footer-sep">·</span>
+        <span><i class="fas fa-envelope"></i> info@deen1travel.com</span>
+      </div>
+      <div class="footer-social">
+        <a class="social-btn fb"><i class="fab fa-facebook-f"></i></a>
+        <a class="social-btn tt"><i class="fab fa-tiktok"></i></a>
+        <a class="social-btn xtwitter"><i class="fab fa-x-twitter"></i></a>
+        <a class="social-btn wa"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Deen 1 Travel & Tour. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <div class="whatsapp-tooltip">Chat on WhatsApp</div>
+  <a class="whatsapp-btn" href="#" onclick="return false;"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<script src="DeenTravelAndTour.js"></script>
+</body>
+</html>

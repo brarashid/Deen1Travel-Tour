@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deen Travel & Tour — Guiding Your Journey in Faith and Beyond</title>
+<meta name="description" content="Deen Travel & Tour — Your trusted partner for Umrah packages, visa assistance, work abroad programs, flight booking, and hotel reservations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="DeenTravelAndTour.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="home.html">
+      <div class="logo-icon"><img src="Deen logo.jpeg" alt="Deen 1 Travel And Tour"></div>
+      <div class="logo-text">
+        <div class="logo-name">DEEN 1 TRAVEL AND TOUR</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="home.html" class="active" data-page="home"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="services.html" data-page="services">Services</a></li>
+      <li><a href="umrah.html" data-page="umrah">Umrah</a></li>
+      <li><a href="work-abroad.html" data-page="work-abroad">Work Abroad</a></li>
+      <li><a href="contact.html" data-page="contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+233592007333" class="btn-secondary" style="padding:10px 18px; font-size:0.82rem; display:flex; gap:6px; align-items:center;"><i class="fas fa-phone"></i> Contact Us</a>
+      <button class="btn-primary" onclick="showPage('contact')"><i class="fas fa-calendar"></i> Book Now</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="home.html" onclick="toggleMenu()"><i class="fas fa-home"></i> Home</a>
+  <a href="about.html" onclick="toggleMenu()"><i class="fas fa-info-circle"></i> About Us</a>
+  <a href="services.html" onclick="toggleMenu()"><i class="fas fa-th-large"></i> Services</a>
+  <a href="umrah.html" onclick="toggleMenu()"><i class="fas fa-kaaba"></i> Umrah Packages</a>
+  <a href="work-abroad.html" onclick="toggleMenu()"><i class="fas fa-globe"></i> Work Abroad</a>
+  <a href="contact.html" onclick="toggleMenu()"><i class="fas fa-phone"></i> Contact</a>
+  <button class="btn-primary" onclick="showPage('contact');toggleMenu()"><i class="fas fa-calendar"></i> Book Consultation</button>
+</div>
+
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="floating-icons">
+      <div class="float-icon"><i class="fas fa-plane"></i></div>
+      <div class="float-icon"><i class="fas fa-moon"></i></div>
+      <div class="float-icon"><i class="fas fa-globe"></i></div>
+      <div class="float-icon"><i class="fas fa-passport"></i></div>
+      <div class="float-icon"><i class="fas fa-star"></i></div>
+    </div>
+    <div class="airplane-anim"><i class="fas fa-plane"></i></div>
+    <div class="container">
+      <div class="hero-split">
+
+        <!-- LEFT: Content -->
+        <div class="hero-left anim-fade-up">
+          <div class="hero-badge"><i class="fas fa-star"></i> Ghana's Trusted Faith-Inspired Travel Partner</div>
+          <h1 class="hero-title">
+            Your Trusted Partner for<br>
+            <span class="accent">Umrah, Travel</span> &<br>
+            Global Opportunities
+          </h1>
+          <p class="hero-subtitle">
+            Premium Umrah packages, visa assistance, work abroad programs, and flight reservations — all guided by faith and excellence.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn-orange" onclick="showPage('contact')"><i class="fas fa-calendar-check"></i> Book Consultation</button>
+            <button class="btn-ghost-white" onclick="showPage('umrah')"><i class="fas fa-kaaba"></i> Explore Umrah</button>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><div class="number" data-target="500">0</div><div class="label">Happy Travelers</div></div>
+            <div class="hero-stat-sep"></div>
+            <div class="hero-stat"><div class="number" data-target="100">0</div><div class="label">Pilgrims Served</div></div>
+            <div class="hero-stat-sep"></div>
+            <div class="hero-stat"><div class="number" data-target="20">0</div><div class="label">Destinations</div></div>
+            <div class="hero-stat-sep"></div>
+            <div class="hero-stat"><div class="number" data-target="95">0</div><div class="label">% Satisfaction</div></div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Glassmorphism Package Card -->
+        <div class="hero-right">
+          <div class="hero-visual-wrap">
+
+            <div class="hero-pkg-card">
+              <div class="hero-pkg-top">
+                <div class="hero-pkg-label"><i class="fas fa-star"></i> Most Popular Package</div>
+                <div class="hero-pkg-badge-tag">Standard</div>
+              </div>
+              <div class="hero-pkg-icon"><i class="fas fa-kaaba"></i></div>
+              <div class="hero-pkg-name">Standard Umrah Package</div>
+              <div class="hero-pkg-sub">Makkah &amp; Madinah · 14 Days</div>
+              <div class="hero-pkg-divider"></div>
+              <ul class="hero-pkg-features">
+                <li><i class="fas fa-check-circle"></i> Return Flight Included</li>
+                <li><i class="fas fa-check-circle"></i> 4-Star Hotel — Steps from Haram</li>
+                <li><i class="fas fa-check-circle"></i> Private Airport Transfer</li>
+                <li><i class="fas fa-check-circle"></i> Dedicated Umrah Guide</li>
+                <li><i class="fas fa-check-circle"></i> Umrah Visa Processing</li>
+              </ul>
+              <button class="hero-pkg-btn" onclick="showPage('contact')">Book This Package <i class="fas fa-arrow-right"></i></button>
+            </div>
+
+            <div class="hero-notify notify-1">
+              <div class="notify-icon notify-green"><i class="fas fa-check"></i></div>
+              <div>
+                <div class="notify-title">Visa Approved!</div>
+                <div class="notify-sub">Processed in 7 days</div>
+              </div>
+            </div>
+            <div class="hero-notify notify-2">
+              <div class="notify-icon notify-gold"><i class="fas fa-star"></i></div>
+              <div>
+                <div class="notify-title">4.9 / 5 Rating</div>
+                <div class="notify-sub">500+ Happy Travelers</div>
+              </div>
+            </div>
+            <div class="hero-notify notify-3">
+              <div class="notify-icon notify-purple"><i class="fas fa-plane"></i></div>
+              <div>
+                <div class="notify-title">Next Departure</div>
+                <div class="notify-sub">Booking Open Now</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="hero-scroll"><span>Scroll Down</span><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-inner" id="trust-inner">
+      <div class="trust-item"><i class="fas fa-check-circle"></i> Licensed Travel Agency</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-star"></i> 5-Star Service</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-kaaba"></i> Certified Umrah Operator</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-globe"></i> 20+ Destinations</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-heart"></i> Faith-Based Values</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-shield-alt"></i> Secure Bookings</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-headset"></i> 24/7 Support</div>
+      <div class="trust-sep">•</div>
+      <!-- Duplicate for seamless loop -->
+      <div class="trust-item"><i class="fas fa-check-circle"></i> Licensed Travel Agency</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-star"></i> 5-Star Service</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-kaaba"></i> Certified Umrah Operator</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-globe"></i> 20+ Destinations</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-heart"></i> Faith-Based Values</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-shield-alt"></i> Secure Bookings</div>
+      <div class="trust-sep">•</div>
+      <div class="trust-item"><i class="fas fa-headset"></i> 24/7 Support</div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-intro">
+        <p>Trusted by hundreds of Ghanaian travelers for Umrah, visa services, and international opportunities.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card anim-fade-up d1">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-body">
+            <div class="stat-number">500<span>+</span></div>
+            <div class="stat-label">Happy Travelers</div>
+          </div>
+        </div>
+        <div class="stat-card anim-fade-up d2">
+          <div class="stat-icon icon-orange"><i class="fas fa-kaaba"></i></div>
+          <div class="stat-body">
+            <div class="stat-number">100<span>+</span></div>
+            <div class="stat-label">Umrah Pilgrims Served</div>
+          </div>
+        </div>
+        <div class="stat-card anim-fade-up d3">
+          <div class="stat-icon icon-blue"><i class="fas fa-globe-americas"></i></div>
+          <div class="stat-body">
+            <div class="stat-number">20<span>+</span></div>
+            <div class="stat-label">Destinations Covered</div>
+          </div>
+        </div>
+        <div class="stat-card anim-fade-up d4">
+          <div class="stat-icon icon-green"><i class="fas fa-smile-beam"></i></div>
+          <div class="stat-body">
+            <div class="stat-number">95<span>%</span></div>
+            <div class="stat-label">Client Satisfaction Rate</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fas fa-th-large"></i> Our Services</div>
+        <h2 class="section-title">Everything You Need for <span>Seamless Travel</span></h2>
+        <p class="section-subtitle">From sacred pilgrimages to international career opportunities, we cover every aspect of your journey with care and expertise.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card svc-purple">
+          <div class="svc-num">01</div>
+          <div class="service-icon"><i class="fas fa-kaaba"></i></div>
+          <h3>Umrah Packages</h3>
+          <p>Complete Umrah travel packages with visa, flights, accommodation in Makkah &amp; Madinah, and guided spiritual support for a fulfilling pilgrimage.</p>
+          <a class="learn-more" onclick="showPage('umrah')">Explore Packages <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card svc-gold">
+          <div class="svc-num">02</div>
+          <div class="service-icon"><i class="fas fa-mosque"></i></div>
+          <h3>Hajj Services</h3>
+          <p>Professional Hajj coordination with registration guidance, visa support, flights, accommodation, transport, and preparation for the sacred rites.</p>
+          <a class="learn-more" onclick="showPage('services')">Explore Hajj Services <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card svc-orange">
+          <div class="svc-num">03</div>
+          <div class="service-icon"><i class="fas fa-passport"></i></div>
+          <h3>Visa Assistance</h3>
+          <p>Professional visa application support for Saudi Arabia, UAE, UK, Canada, and more. We handle documentation, applications, and follow-ups.</p>
+          <a class="learn-more" onclick="showPage('services')">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card svc-blue">
+          <div class="svc-num">04</div>
+          <div class="service-icon"><i class="fas fa-globe-americas"></i></div>
+          <h3>Work Abroad Programs</h3>
+          <p>Explore career opportunities in Saudi Arabia, UAE, Qatar, Canada, UK, and more. We assist from CV review to visa processing.</p>
+          <a class="learn-more" onclick="showPage('work-abroad')">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card svc-teal">
+          <div class="svc-num">05</div>
+          <div class="service-icon"><i class="fas fa-plane"></i></div>
+          <h3>Flight Booking</h3>
+          <p>Competitive flight reservations on all major airlines with flexible booking options, group discounts, and 24/7 booking support.</p>
+          <a class="learn-more" onclick="showPage('services')">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card svc-rose">
+          <div class="svc-num">06</div>
+          <div class="service-icon"><i class="fas fa-hotel"></i></div>
+          <h3>Hotel Reservations</h3>
+          <p>Carefully selected hotels near Masjid Al-Haram and Masjid An-Nabawi, as well as international accommodations for business and leisure travel.</p>
+          <a class="learn-more" onclick="showPage('services')">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card svc-green">
+          <div class="svc-num">07</div>
+          <div class="service-icon"><i class="fas fa-clipboard-list"></i></div>
+          <h3>Travel Consultation</h3>
+          <p>One-on-one expert consultation sessions to plan your ideal trip, navigate travel requirements, and ensure a smooth journey from start to finish.</p>
+          <a class="learn-more" onclick="showPage('contact')">Book Session <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why-section">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-visual">
+          <div class="why-big-card">
+            <div class="section-tag" style="background:rgba(255,255,255,0.1); border-color:rgba(255,255,255,0.2); color:rgba(255,255,255,0.8);"><i class="fas fa-award"></i> Why Deen Travel</div>
+            <h3>Ghana's Premier Faith-Inspired Travel Agency</h3>
+            <p>Since our founding, we have been dedicated to making every journey meaningful — whether it's a spiritual pilgrimage or a life-changing move abroad. We combine professionalism with Islamic values.</p>
+            <div class="why-badge"><i class="fas fa-shield-alt"></i> Certified & Licensed Operator</div>
+          </div>
+          <div class="why-float">
+            <div class="why-float-icon"><i class="fas fa-star"></i></div>
+            <div class="why-float-text">
+              <div class="num">4.9/5</div>
+              <div class="lab">Average Client Rating</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="section-tag"><i class="fas fa-check-circle"></i> Our Strengths</div>
+          <h2 class="section-title">Reasons to <span>Choose Us</span></h2>
+          <ul class="why-reasons">
+            <li class="why-reason">
+              <div class="reason-check purple"><i class="fas fa-check"></i></div>
+              <div class="reason-text"><strong>Trusted Travel Experts</strong><span>Years of experience managing Umrah trips and international travel for Ghanaian clients.</span></div>
+            </li>
+            <li class="why-reason">
+              <div class="reason-check orange"><i class="fas fa-tag"></i></div>
+              <div class="reason-text"><strong>Affordable Packages</strong><span>Competitive pricing without compromising on quality, comfort, or service.</span></div>
+            </li>
+            <li class="why-reason">
+              <div class="reason-check purple"><i class="fas fa-user-tie"></i></div>
+              <div class="reason-text"><strong>Professional Guidance</strong><span>Dedicated travel consultants who guide you through every step of your journey.</span></div>
+            </li>
+            <li class="why-reason">
+              <div class="reason-check orange"><i class="fas fa-headset"></i></div>
+              <div class="reason-text"><strong>Personalized Support</strong><span>Tailored travel plans designed around your specific needs, budget, and schedule.</span></div>
+            </li>
+            <li class="why-reason">
+              <div class="reason-check purple"><i class="fas fa-file-alt"></i></div>
+              <div class="reason-text"><strong>Reliable Visa Assistance</strong><span>Proven track record in securing visas for Saudi Arabia, UAE, UK, Canada and more.</span></div>
+            </li>
+            <li class="why-reason">
+              <div class="reason-check orange"><i class="fas fa-mosque"></i></div>
+              <div class="reason-text"><strong>Faith-Based Service Values</strong><span>We operate with integrity, honesty, and a deep commitment to Islamic principles.</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="packages-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fas fa-kaaba"></i> Umrah Packages</div>
+        <h2 class="section-title">Choose Your <span>Perfect Package</span></h2>
+        <p class="section-subtitle">We offer carefully crafted Umrah packages to suit every pilgrim's needs and budget. All packages include visa processing and guided support.</p>
+      </div>
+      <div class="packages-grid">
+        <div class="package-card">
+          <div class="package-header">
+            <div class="package-tier"><i class="fas fa-leaf"></i> Economy</div>
+            <div class="package-name">Economy Package</div>
+            <div class="package-price">Contact Us<small> for pricing</small></div>
+          </div>
+          <div class="package-body">
+            <ul class="package-features">
+              <li><i class="fas fa-check-circle"></i> 10-Day Duration</li>
+              <li><i class="fas fa-check-circle"></i> 3-Star Accommodation</li>
+              <li><i class="fas fa-check-circle"></i> Return Flight Included</li>
+              <li><i class="fas fa-check-circle"></i> Umrah Visa Included</li>
+              <li><i class="fas fa-check-circle"></i> Group Transport</li>
+              <li><i class="fas fa-check-circle"></i> Guide Assistance</li>
+              <li class="miss"><i class="fas fa-times-circle"></i> Private Transport</li>
+              <li class="miss"><i class="fas fa-times-circle"></i> Premium Hotel</li>
+            </ul>
+            <button class="btn-secondary" style="width:100%; justify-content:center;" onclick="showPage('contact')">Book Economy</button>
+          </div>
+        </div>
+        <div class="package-card featured">
+          <div class="package-badge-popular">Most Popular</div>
+          <div class="package-header">
+            <div class="package-tier"><i class="fas fa-star"></i> Standard</div>
+            <div class="package-name">Standard Package</div>
+            <div class="package-price">Contact Us<small> for pricing</small></div>
+          </div>
+          <div class="package-body">
+            <ul class="package-features">
+              <li><i class="fas fa-check-circle"></i> 14-Day Duration</li>
+              <li><i class="fas fa-check-circle"></i> 4-Star Accommodation</li>
+              <li><i class="fas fa-check-circle"></i> Return Flight Included</li>
+              <li><i class="fas fa-check-circle"></i> Umrah Visa Included</li>
+              <li><i class="fas fa-check-circle"></i> Private Transport</li>
+              <li><i class="fas fa-check-circle"></i> Dedicated Guide</li>
+              <li><i class="fas fa-check-circle"></i> Madinah Visit</li>
+              <li class="miss"><i class="fas fa-times-circle"></i> 5-Star Hotel</li>
+            </ul>
+            <button class="btn-orange" style="width:100%; justify-content:center;" onclick="showPage('contact')">Book Standard</button>
+          </div>
+        </div>
+        <div class="package-card gold">
+          <div class="package-header">
+            <div class="package-tier"><i class="fas fa-crown"></i> Premium</div>
+            <div class="package-name">Premium Package</div>
+            <div class="package-price">Contact Us<small> for pricing</small></div>
+          </div>
+          <div class="package-body">
+            <ul class="package-features">
+              <li><i class="fas fa-check-circle"></i> 21-Day Duration</li>
+              <li><i class="fas fa-check-circle"></i> 5-Star Accommodation</li>
+              <li><i class="fas fa-check-circle"></i> Business Class Flight</li>
+              <li><i class="fas fa-check-circle"></i> Umrah Visa Included</li>
+              <li><i class="fas fa-check-circle"></i> VIP Private Transport</li>
+              <li><i class="fas fa-check-circle"></i> Personal Guide</li>
+              <li><i class="fas fa-check-circle"></i> Madinah + Taif Visit</li>
+              <li><i class="fas fa-check-circle"></i> Full Meals Included</li>
+            </ul>
+            <button class="btn-primary" style="width:100%; justify-content:center;" onclick="showPage('contact')">Book Premium</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fas fa-comments"></i> Testimonials</div>
+        <h2 class="section-title">What Our Clients <span style="color:var(--orange-light)">Say About Us</span></h2>
+        <p class="section-subtitle" style="margin:0 auto;">Thousands of travelers have trusted Deen Travel for their most important journeys. Here's what they have to say.</p>
+      </div>
+      <div class="testimonials-track" id="testimonials-track">
+        <div class="testimonials-carousel" id="testimonials-carousel">
+          <div class="testimonial-card">
+            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"Deen Travel made my Umrah journey the most spiritually fulfilling experience of my life. Every detail was handled perfectly — from the visa to the hotel. Truly a world-class service."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div><div class="author-name">Alhaji Abdul Rahman</div><div class="author-label">Umrah Pilgrim — Accra</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"The visa assistance team was incredible. They handled all my documentation for the UAE work visa with such professionalism. I got my visa approved in just 2 weeks!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:linear-gradient(135deg,var(--orange),#FFD080);">F</div>
+              <div><div class="author-name">Fatima Mensah</div><div class="author-label">Work Visa Client — Kumasi</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"I booked my entire family's trip to Saudi Arabia through Deen Travel. The Standard package was excellent value. The team was available around the clock throughout our journey."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:linear-gradient(135deg,#0070D6,#00A0E0);">M</div>
+              <div><div class="author-name">Mohammed Al-Hassan</div><div class="author-label">Family Traveler — Tamale</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"Professional, transparent, and genuinely caring. Deen Travel helped me secure a nursing job opportunity in the UK. Their documentation support was thorough and reassuring."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:linear-gradient(135deg,#00A040,#00D060);">A</div>
+              <div><div class="author-name">Aisha Boateng</div><div class="author-label">Work Abroad Client — Accra</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-text">"The Premium Umrah package was worth every penny. 5-star hotel just steps from the Haram, business class flights, and a personal guide who was knowledgeable and patient."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:linear-gradient(135deg,#C00060,#FF0080);">Z</div>
+              <div><div class="author-name">Zainab Osei</div><div class="author-label">Premium Umrah Client</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" onclick="moveCarousel(-1)"><i class="fas fa-chevron-left"></i></button>
+        <div class="carousel-dots" id="carousel-dots">
+          <div class="carousel-dot active" onclick="goToSlide(0)"></div>
+          <div class="carousel-dot" onclick="goToSlide(1)"></div>
+          <div class="carousel-dot" onclick="goToSlide(2)"></div>
+        </div>
+        <button class="carousel-btn" onclick="moveCarousel(1)"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="section-tag" style="background:rgba(255,255,255,0.12); border-color:rgba(255,255,255,0.2); color:rgba(255,255,255,0.9);"><i class="fas fa-rocket"></i> Get Started Today</div>
+        <h2>Ready to Begin Your Journey?</h2>
+        <p>Book a free consultation with our travel experts and let us plan your perfect trip — whether it's a blessed Umrah or a new life abroad.</p>
+        <div class="cta-buttons">
+          <button class="btn-white" onclick="showPage('contact')"><i class="fas fa-phone"></i> Contact Us</button>
+          <button class="btn-orange" onclick="showPage('contact')"><i class="fas fa-calendar-check"></i> Book Consultation</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fas fa-question-circle"></i> FAQ</div>
+        <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+        <p class="section-subtitle" style="margin:0 auto;">Have questions? We have answers. If you don't find what you're looking for, feel free to contact us directly.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">How do I book an Umrah package with Deen Travel? <i class="fas fa-plus"></i></div>
+          <div class="faq-answer">Simply contact us through our website, call our office, or send us a WhatsApp message. Our team will schedule a free consultation to discuss your preferred dates, budget, and package options, then guide you through the registration process.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">How long does the Umrah visa process take? <i class="fas fa-plus"></i></div>
+          <div class="faq-answer">The Umrah visa typically takes between 5 to 14 working days once all required documents are submitted correctly. Our visa team works diligently to expedite the process and will keep you updated at every stage.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">What documents do I need for a work abroad visa? <i class="fas fa-plus"></i></div>
+          <div class="faq-answer">Requirements vary by destination country and job type. Generally, you'll need a valid passport, educational certificates, work experience letters, medical certificate, and police clearance. Our consultants will provide a complete checklist specific to your situation.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">Do you offer payment plans for Umrah packages? <i class="fas fa-plus"></i></div>
+          <div class="faq-answer">Yes, we offer flexible payment plans to make your Umrah journey accessible. We typically require a deposit to secure your booking, with the balance payable in installments. Contact us to discuss arrangements that work for your budget.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">Are the work abroad opportunities guaranteed? <i class="fas fa-plus"></i></div>
+          <div class="faq-answer">Employment opportunities are subject to employer selection and immigration approval processes. We provide full support in documentation, application guidance, and visa processing — but final decisions rest with the employer and immigration authorities. We strive for the highest success rates possible.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fas fa-newspaper"></i> Travel Blog</div>
+        <h2 class="section-title">Insights, Tips & <span>Travel Guides</span></h2>
+        <p class="section-subtitle" style="margin:0 auto;">Stay informed with our latest articles on Umrah preparation, visa updates, travel guides, and work-abroad advice.</p>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card">
+          <div class="blog-thumb t1"><i class="fas fa-kaaba"></i></div>
+          <div class="blog-content">
+            <div class="blog-tag">Umrah Tips</div>
+            <h4>10 Essential Tips for First-Time Umrah Pilgrims</h4>
+            <p>Everything you need to know before embarking on your sacred journey to Makkah — from health preparation to spiritual readiness.</p>
+            <div class="blog-meta"><span>June 2025</span><span>5 min read</span></div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-thumb t2"><i class="fas fa-clipboard-list"></i></div>
+          <div class="blog-content">
+            <div class="blog-tag">Visa Updates</div>
+            <h4>Saudi Arabia Visa Requirements for 2025: What's New</h4>
+            <p>The latest updates on Saudi Umrah and visit visa requirements, processing times, and documentation changes for Ghanaian travelers.</p>
+            <div class="blog-meta"><span>May 2025</span><span>4 min read</span></div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-thumb t3"><i class="fas fa-globe"></i></div>
+          <div class="blog-content">
+            <div class="blog-tag">Work Abroad</div>
+            <h4>Top 5 Countries Hiring Ghanaians in 2025</h4>
+            <p>Discover the best international job markets for Ghanaian professionals, from healthcare roles in the UK to engineering in the Gulf States.</p>
+            <div class="blog-meta"><span>April 2025</span><span>6 min read</span></div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-thumb t4"><i class="fas fa-plane"></i></div>
+          <div class="blog-content">
+            <div class="blog-tag">Travel Guide</div>
+            <h4>A Complete Guide to Madinah: What to Visit & Where to Stay</h4>
+            <p>Our comprehensive guide to the blessed city of Madinah — from Masjid An-Nabawi to historic sites and recommended halal restaurants.</p>
+            <div class="blog-meta"><span>March 2025</span><span>7 min read</span></div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-thumb t5"><i class="fas fa-briefcase"></i></div>
+          <div class="blog-content">
+            <div class="blog-tag">Work Abroad</div>
+            <h4>How to Write a CV That Gets Noticed by Gulf Employers</h4>
+            <p>Expert tips on crafting a professional CV tailored for the GCC job market — formatting, keywords, and common mistakes to avoid.</p>
+            <div class="blog-meta"><span>February 2025</span><span>5 min read</span></div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-thumb t6"><i class="fas fa-hands-praying"></i></div>
+          <div class="blog-content">
+            <div class="blog-tag">Umrah Tips</div>
+            <h4>How to Prepare Spiritually for Your Umrah Journey</h4>
+            <p>A faith-centred guide to maximizing the spiritual benefits of Umrah — duas, intentions, acts of worship, and mindful preparation.</p>
+            <div class="blog-meta"><span>January 2025</span><span>8 min read</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- FOOTER -->
+<footer>
+  <div class="footer-accent"></div>
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand-wrap">
+        <div class="logo" style="text-decoration:none; justify-content:center;">
+          <div class="logo-icon"><img src="Deen logo.jpeg" alt="Deen 1 Travel And Tour"></div>
+          <div class="logo-text">
+            <div class="logo-name" style="color:white;">DEEN 1 TRAVEL AND TOUR</div>
+          </div>
+        </div>
+        <p class="footer-tagline">Guiding Your Journey in Faith and Beyond</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="home.html">Home</a>
+        <span class="footer-sep">·</span>
+        <a href="about.html">About</a>
+        <span class="footer-sep">·</span>
+        <a href="services.html">Services</a>
+        <span class="footer-sep">·</span>
+        <a href="umrah.html">Umrah</a>
+        <span class="footer-sep">·</span>
+        <a href="work-abroad.html">Work Abroad</a>
+        <span class="footer-sep">·</span>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-contact-row">
+        <span><i class="fas fa-map-marker-alt"></i> Accra, Ghana</span>
+        <span class="footer-sep">·</span>
+        <span><i class="fas fa-phone"></i> +233 592 007 333 / +233 595 622 500</span>
+        <span class="footer-sep">·</span>
+        <span><i class="fas fa-envelope"></i> info@deen1travel.com</span>
+      </div>
+      <div class="footer-social">
+        <a class="social-btn fb"><i class="fab fa-facebook-f"></i></a>
+        <a class="social-btn tt"><i class="fab fa-tiktok"></i></a>
+        <a class="social-btn xtwitter"><i class="fab fa-x-twitter"></i></a>
+        <a class="social-btn wa"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Deen 1 Travel & Tour. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <div class="whatsapp-tooltip">Chat on WhatsApp</div>
+  <a class="whatsapp-btn" href="#" onclick="return false;"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<script src="DeenTravelAndTour.js"></script>
+</body>
+</html>

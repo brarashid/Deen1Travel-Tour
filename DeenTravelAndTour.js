@@ -1,11 +1,15 @@
 // ===== PAGE NAVIGATION =====
 function showPage(page) {
-  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-  document.getElementById('page-' + page).classList.add('active');
-  document.querySelectorAll('.nav-links a').forEach(a => {
-    a.classList.toggle('active', a.getAttribute('data-page') === page);
-  });
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  const pageFiles = {
+    home: 'home.html',
+    about: 'about.html',
+    services: 'services.html',
+    umrah: 'umrah.html',
+    'work-abroad': 'work-abroad.html',
+    contact: 'contact.html'
+  };
+  if (!pageFiles[page]) throw new Error('Unknown page: ' + page);
+  window.location.href = pageFiles[page];
 }
 
 // ===== NAVBAR SCROLL =====
@@ -42,11 +46,14 @@ function goToSlide(i) {
 }
 function updateCarousel() {
   const carousel = document.getElementById('testimonials-carousel');
+  if (!carousel) return;
   const cardWidth = 374;
   carousel.style.transform = `translateX(-${currentSlide * cardWidth}px)`;
   document.querySelectorAll('.carousel-dot').forEach((d, i) => d.classList.toggle('active', i === currentSlide));
 }
-setInterval(() => { currentSlide = currentSlide >= maxSlide ? 0 : currentSlide + 1; updateCarousel(); }, 5000);
+if (document.getElementById('testimonials-carousel')) {
+  setInterval(() => { currentSlide = currentSlide >= maxSlide ? 0 : currentSlide + 1; updateCarousel(); }, 5000);
+}
 
 // ===== ANIMATED COUNTERS =====
 function animateCounters() {
