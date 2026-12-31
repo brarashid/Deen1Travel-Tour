@@ -59,16 +59,10 @@ if (document.getElementById('testimonials-carousel')) {
 function animateCounters() {
   document.querySelectorAll('[data-target]').forEach(el => {
     const target = parseInt(el.getAttribute('data-target'));
-    let current = 0;
-    const step = target / 60;
-    const timer = setInterval(() => {
-      current = Math.min(target, current + step);
-      el.textContent = Math.floor(current) + (target >= 95 ? '' : '+');
-      if (current >= target) { el.textContent = target + (target >= 95 ? '' : '+'); clearInterval(timer); }
-    }, 16);
+    el.textContent = target + (target >= 95 ? '' : '+');
   });
 }
-setTimeout(animateCounters, 800);
+animateCounters();
 
 // ===== FORM SUBMIT =====
 function handleFormSubmit(btn) {

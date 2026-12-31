@@ -192,13 +192,16 @@ body {
 /* ===== HERO ===== */
 .hero {
   min-height: 100vh;
-  background: linear-gradient(135deg, var(--purple-deeper) 0%, var(--purple-dark) 40%, #1A0050 100%);
+  background:
+    linear-gradient(135deg, rgba(15,0,32,0.42) 0%, rgba(90,0,200,0.30) 45%, rgba(26,0,80,0.45) 100%),
+    url("images/Saudi background.jpg") center 28% / cover no-repeat;
   position: relative; overflow: hidden;
   display: flex; align-items: center;
   padding-top: 72px;
 }
 .hero-bg-pattern {
   position: absolute; inset: 0;
+  opacity: 0.45;
   background-image:
     radial-gradient(circle at 20% 50%, rgba(255,122,0,0.12) 0%, transparent 50%),
     radial-gradient(circle at 80% 20%, rgba(90,0,200,0.4) 0%, transparent 40%),
@@ -1277,6 +1280,7 @@ footer {
 .hero-orb {
   position: absolute; border-radius: 50%;
   filter: blur(90px); pointer-events: none; z-index: 0;
+  opacity: 0.35;
 }
 .orb-1 {
   width: 480px; height: 480px;
@@ -1297,6 +1301,13 @@ footer {
   align-items: center;
   padding: 80px 0 60px;
   width: 100%;
+}
+
+.hero *,
+.hero *::before,
+.hero *::after {
+  animation: none !important;
+  transition: none !important;
 }
 .hero-left { position: relative; z-index: 2; }
 .hero-right {
