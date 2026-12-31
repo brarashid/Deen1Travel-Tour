@@ -705,6 +705,26 @@ footer {
   background: linear-gradient(135deg, var(--purple-dark), var(--purple-deeper));
   padding: 120px 0 60px; position: relative; overflow: hidden;
 }
+.about-page-hero {
+  background:
+    linear-gradient(135deg, rgba(61,0,138,0.68), rgba(42,0,94,0.72)),
+    url("images/About.jpg") center 48% / cover no-repeat;
+}
+.services-page-hero {
+  background:
+    linear-gradient(135deg, rgba(61,0,138,0.68), rgba(42,0,94,0.72)),
+    url("images/Serives.jpg") center 48% / cover no-repeat;
+}
+.work-page-hero {
+  background:
+    linear-gradient(135deg, rgba(61,0,138,0.68), rgba(42,0,94,0.72)),
+    url("images/Work.jpg") center 48% / cover no-repeat;
+}
+.contact-page-hero {
+  background:
+    linear-gradient(135deg, rgba(61,0,138,0.68), rgba(42,0,94,0.72)),
+    url("images/Contact.jpg") center 48% / cover no-repeat;
+}
 .page-hero::before {
   content: ''; position: absolute; inset: 0;
   background: radial-gradient(circle at 80% 50%, rgba(255,122,0,0.1) 0%, transparent 60%);
@@ -822,7 +842,9 @@ footer {
 
 /* ===== UMRAH PAGE ===== */
 .umrah-hero {
-  background: linear-gradient(135deg, #0F0020, var(--purple-dark));
+  background:
+    linear-gradient(135deg, rgba(15,0,32,0.72), rgba(61,0,138,0.68)),
+    url("images/Umrah.jpg") center 52% / cover no-repeat;
   padding: 120px 0 60px; text-align: center; position: relative; overflow: hidden;
 }
 .umrah-hero::before {
