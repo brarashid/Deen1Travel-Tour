@@ -186,54 +186,29 @@
       <div class="section-header">
         <div class="section-tag"><i class="fas fa-camera"></i> Client Moments</div>
         <h2 class="section-title">Moments From Our <span>Umrah Clients</span></h2>
-        <p class="section-subtitle" style="margin:0 auto;">A gallery of cherished memories shared by our Umrah clients. Real client photos will be added here as they become available.</p>
+        <p class="section-subtitle" style="margin:0 auto;">A gallery of cherished memories shared by our Umrah clients during their sacred journey.</p>
       </div>
-      <div class="gallery-grid gallery-grid--photos" style="margin-top:48px;">
-        <div class="gallery-card">
-          <div class="gallery-media gallery-media--photo"><i class="fas fa-camera"></i></div>
-          <div class="gallery-content">
-            <span><i class="fas fa-image"></i> Client photo pending</span>
-            <h3>Add a client moment</h3>
-          </div>
-        </div>
-        <div class="gallery-card">
-          <div class="gallery-media gallery-media--photo"><i class="fas fa-camera"></i></div>
-          <div class="gallery-content">
-            <span><i class="fas fa-image"></i> Client photo pending</span>
-            <h3>Add a client moment</h3>
-          </div>
-        </div>
-        <div class="gallery-card">
-          <div class="gallery-media gallery-media--photo"><i class="fas fa-camera"></i></div>
-          <div class="gallery-content">
-            <span><i class="fas fa-image"></i> Client photo pending</span>
-            <h3>Add a client moment</h3>
-          </div>
-        </div>
-        <div class="gallery-card">
-          <div class="gallery-media gallery-media--photo"><i class="fas fa-camera"></i></div>
-          <div class="gallery-content">
-            <span><i class="fas fa-image"></i> Client photo pending</span>
-            <h3>Add a client moment</h3>
-          </div>
-        </div>
-        <div class="gallery-card">
-          <div class="gallery-media gallery-media--photo"><i class="fas fa-camera"></i></div>
-          <div class="gallery-content">
-            <span><i class="fas fa-image"></i> Client photo pending</span>
-            <h3>Add a client moment</h3>
-          </div>
-        </div>
-        <div class="gallery-card">
-          <div class="gallery-media gallery-media--photo"><i class="fas fa-camera"></i></div>
-          <div class="gallery-content">
-            <span><i class="fas fa-image"></i> Client photo pending</span>
-            <h3>Add a client moment</h3>
-          </div>
-        </div>
+      <div class="gallery-grid gallery-grid--photos" id="client-moments-grid" style="margin-top:48px;"></div>
+      <div class="gallery-view-all">
+        <button class="btn-primary" type="button" onclick="openClientMomentSlide(0)">
+          <i class="fas fa-images"></i> View all 39 photos
+        </button>
       </div>
     </div>
   </section>
+
+  <div class="client-moment-lightbox" id="client-moment-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Umrah client moments slideshow">
+    <button class="lightbox-close" type="button" onclick="closeClientMomentSlide()" aria-label="Close slideshow"><i class="fas fa-times"></i></button>
+    <button class="lightbox-arrow lightbox-prev" type="button" onclick="moveClientMomentSlide(-1)" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
+    <div class="lightbox-stage">
+      <img id="client-moment-lightbox-image" src="" alt="">
+      <div class="lightbox-caption">
+        <span>Umrah client moments</span>
+        <strong id="client-moment-counter">1 / 39</strong>
+      </div>
+    </div>
+    <button class="lightbox-arrow lightbox-next" type="button" onclick="moveClientMomentSlide(1)" aria-label="Next photo"><i class="fas fa-chevron-right"></i></button>
+  </div>
 
   <section class="booking-steps">
     <div class="container">
@@ -323,6 +298,85 @@
   <a class="whatsapp-btn" href="#" onclick="return false;"><i class="fab fa-whatsapp"></i></a>
 </div>
 
+<script>
+  const clientMomentImages = [
+    'Gallery-2.pdf.jpg', 'Gallery-6.pdf.jpg', 'Gallery-7.pdf.jpg',
+    'Gallery-8.pdf.jpg', 'Gallery-9.pdf.jpg', 'Gallery-10.pdf.jpg',
+    'Gallery-15.pdf.jpg', 'Gallery-16.pdf.jpg', 'Gallery-17.pdf.jpg',
+    'Gallery-18.pdf.jpg', 'Gallery-19.pdf.jpg', 'Gallery-20.pdf.jpg',
+    'Gallery-21.pdf.jpg', 'Gallery-30.pdf.jpg', 'Gallery-52.pdf.jpg',
+    'Gallery-53.pdf.jpg', 'Gallery-54.pdf.jpg', 'Gallery-55.pdf.jpg',
+    'Gallery-56.pdf.jpg', 'Gallery-57.pdf.jpg', 'Gallery-58.pdf.jpg',
+    'Gallery-59.pdf.jpg', 'Gallery-60.pdf.jpg', 'Gallery-61.pdf.jpg',
+    'Gallery-62.pdf.jpg', 'Gallery-63.pdf.jpg', 'Gallery-64.pdf.jpg',
+    'Gallery-65.pdf.jpg', 'Gallery-66.pdf.jpg', 'Gallery-67.pdf.jpg',
+    'Gallery-68.pdf.jpg', 'Gallery-69.pdf.jpg', 'Gallery-71.pdf.jpg',
+    'Gallery-74.pdf.jpg', 'Gallery-75.pdf.jpg', 'Gallery-76.pdf.jpg',
+    'Gallery-77.pdf.jpg', 'Gallery-78.pdf.jpg', 'Gallery-79.pdf.jpg'
+  ];
+  const clientMomentsGrid = document.getElementById('client-moments-grid');
+  const lightbox = document.getElementById('client-moment-lightbox');
+  const lightboxImage = document.getElementById('client-moment-lightbox-image');
+  const lightboxCounter = document.getElementById('client-moment-counter');
+  let currentClientMoment = 0;
+  let touchStartX = 0;
+
+  clientMomentsGrid.innerHTML = clientMomentImages.slice(0, 6).map((filename, index) => `
+    <button class="gallery-card gallery-card--button" type="button" onclick="openClientMomentSlide(${index})" aria-label="View Umrah client photo ${index + 1}">
+      <div class="gallery-media gallery-media--photo">
+        <img src="Gallery/${filename}" alt="Umrah client moment ${index + 1}" loading="lazy">
+      </div>
+      <div class="gallery-content">
+        <span><i class="fas fa-camera"></i> Umrah client moment</span>
+        <h3>Click to view</h3>
+      </div>
+    </button>
+  `).join('');
+
+  function updateClientMomentSlide() {
+    const filename = clientMomentImages[currentClientMoment];
+    lightboxImage.src = `Gallery/${filename}`;
+    lightboxImage.alt = `Umrah client moment ${currentClientMoment + 1}`;
+    lightboxCounter.textContent = `${currentClientMoment + 1} / ${clientMomentImages.length}`;
+  }
+
+  function openClientMomentSlide(index) {
+    currentClientMoment = index;
+    updateClientMomentSlide();
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    lightbox.querySelector('.lightbox-close').focus();
+  }
+
+  function closeClientMomentSlide() {
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  function moveClientMomentSlide(direction) {
+    currentClientMoment = (currentClientMoment + direction + clientMomentImages.length) % clientMomentImages.length;
+    updateClientMomentSlide();
+  }
+
+  lightbox.addEventListener('click', event => {
+    if (event.target === lightbox) closeClientMomentSlide();
+  });
+  lightbox.addEventListener('touchstart', event => {
+    touchStartX = event.changedTouches[0].screenX;
+  }, { passive: true });
+  lightbox.addEventListener('touchend', event => {
+    const distance = event.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(distance) > 50) moveClientMomentSlide(distance > 0 ? -1 : 1);
+  }, { passive: true });
+  document.addEventListener('keydown', event => {
+    if (!lightbox.classList.contains('open')) return;
+    if (event.key === 'Escape') closeClientMomentSlide();
+    if (event.key === 'ArrowLeft') moveClientMomentSlide(-1);
+    if (event.key === 'ArrowRight') moveClientMomentSlide(1);
+  });
+</script>
 <script src="DeenTravelAndTour.js"></script>
 </body>
 </html>

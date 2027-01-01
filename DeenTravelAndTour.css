@@ -1041,6 +1041,108 @@ footer {
   line-height: 1.25;
 }
 
+.gallery-card--button {
+  width: 100%;
+  min-height: 250px;
+  padding: 0;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+}
+.gallery-card--button:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+.gallery-view-all {
+  display: flex;
+  justify-content: center;
+  margin-top: 34px;
+}
+.client-moment-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 68px 92px 42px;
+  background: rgba(10, 5, 16, 0.96);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+.client-moment-lightbox.open {
+  opacity: 1;
+  visibility: visible;
+}
+.lightbox-stage {
+  position: relative;
+  width: min(100%, 980px);
+  height: calc(100vh - 132px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lightbox-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.45);
+}
+.lightbox-caption {
+  position: absolute;
+  left: 50%;
+  bottom: -34px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: rgba(255,255,255,0.72);
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+.lightbox-caption strong {
+  color: white;
+  font-size: 0.82rem;
+}
+.lightbox-close,
+.lightbox-arrow {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255,255,255,0.22);
+  background: rgba(255,255,255,0.08);
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.lightbox-close:hover,
+.lightbox-arrow:hover {
+  background: rgba(255,255,255,0.18);
+}
+.lightbox-close {
+  top: 22px;
+  right: 24px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 1.05rem;
+}
+.lightbox-arrow {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font-size: 1.05rem;
+}
+.lightbox-arrow:hover { transform: translateY(-50%) scale(1.05); }
+.lightbox-prev { left: 24px; }
+.lightbox-next { right: 24px; }
+
 .booking-steps { padding: 80px 0; background: var(--bg-light); }
 .steps-track {
   display: flex; gap: 0; position: relative; margin-top: 48px;
@@ -1291,6 +1393,20 @@ footer {
   .countries-grid { grid-template-columns: repeat(2, 1fr); }
   .gallery-grid { grid-auto-rows: 220px; }
   .gallery-content { padding: 18px; }
+  .gallery-card--button { min-height: 220px; }
+  .client-moment-lightbox { padding: 62px 16px 42px; }
+  .lightbox-stage { height: calc(100vh - 118px); }
+  .lightbox-arrow {
+    top: auto;
+    bottom: 18px;
+    transform: none;
+    width: 44px;
+    height: 44px;
+  }
+  .lightbox-arrow:hover { transform: scale(1.05); }
+  .lightbox-prev { left: calc(50% - 54px); }
+  .lightbox-next { right: calc(50% - 54px); }
+  .lightbox-caption { bottom: 54px; }
   .values-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
