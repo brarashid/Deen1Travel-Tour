@@ -1805,6 +1805,26 @@ footer {
 
 /* Team avatars */
 .team-avatar i { font-size: 4rem; color: rgba(255,255,255,0.7); }
+.team-card .team-avatar {
+  position: relative;
+  overflow: hidden;
+}
+.team-avatar--placeholder::after {
+  content: 'Profile photo pending';
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  width: max-content;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.14);
+  color: rgba(255,255,255,0.82);
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
 
 /* Testimonial stars */
 .testimonial-stars i { color: #FFB800; font-size: 0.88rem; margin: 0 1px; }
